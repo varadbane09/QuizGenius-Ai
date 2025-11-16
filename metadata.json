@@ -1,0 +1,7 @@
+{
+  "name": "  QuizGenius AI",
+  "description": "An AI-powered study assistant that transforms your notes into interactive quizzes, exams, and study materials. Upload photos of your textbook, get personalized learning paths, and track your progress with a gamified experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
